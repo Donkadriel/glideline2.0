@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root{
+    /* colors */
+ --blue: #1687de;
+ --blue-hover: color-mix(in srgb, var(--blue) 88%, black);
+ --navy: #02274a;
+ --deep-blue: #063463;
+ --light-blue: #e3edf9;
+ --pale-blue: #cadef3;
+ --page-bg: #f3f7fe;
+ --grey-text: #475667;
+ --white: #ffffff;
+ --delayed: #f5b21b;
+ --cancelled: #c2410c;
+ --placeholder: #c9ced6;
+
+    /* typography */
+ --font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+ --h1: 700 3.5rem/4rem var(--font-family);        /* 56/64 Bold */
+ --h2: 700 2.25rem/2.75rem var(--font-family);    /* 36/44 Bold */
+ --h3: 600 1.5rem/2rem var(--font-family);        /* 24/32 SemiBold */
+ --body: 400 1.125rem/1.75rem var(--font-family); /* 18/28 Regular */
+ --small: 400 1rem/1.5rem var(--font-family);     /* 16/24 Regular */
+ --button: 700 1.125rem/1.5rem var(--font-family);/* 18/24 Bold */
+ --caption: 500 0.875rem/1.25rem var(--font-family); /* 14/20 Medium */
+
+    /* Spacing (4px scale) */
+ --space-1: 0.25rem;
+ --space-2: 0.5rem;
+ --space-3: 0.75rem;
+ --space-4: 1rem;
+ --space-5: 1.5rem;
+ --space-6: 2rem;
+ --space-7: 3rem;
+ --space-8: 5rem;
+
+
+
+
+}
+
+
